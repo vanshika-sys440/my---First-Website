@@ -1,0 +1,284 @@
+/* ===========================================================
+   RESET
+=========================================================== */
+* {
+    margin: 0;                  
+    padding: 0;                 
+    box-sizing: border-box;     
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;   
+    color: #2e2e2e;                   
+}
+
+/* ===========================================================
+   OFFER BANNER
+=========================================================== */
+.offer-banner {
+    background-color: #ffe9d6;
+    color: #a06a3e;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* ===========================================================
+   NAVBAR
+   
+=========================================================== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;                  
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 60px;             
+    border-bottom: 1px solid #eee;  
+    background-color: #ffffff;      
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #5c3a21;          
+}
+
+
+.nav-links a {
+    margin-left: 30px;       
+    text-decoration: none;
+    color: #2e2e2e;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #c08552;
+}
+
+/* ===========================================================
+   HERO SECTION
+   
+=========================================================== */
+.hero {
+    height: 100vh;
+    margin-top: 38px;
+
+    background-color: #000;
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                       url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+
+.btn {
+    display: inline-block;      
+    padding: 12px 30px;
+    background-color: #c08552;
+    color: white;
+    text-decoration: none;
+    border: 2px solid #a06a3e;   
+    border-radius: 30px;
+    font-weight: bold;
+    transition:background-color 0.3s, transform0.3s;
+}
+
+.btn:hover {
+    background-color: #a06a3e;
+    transform: translateY(-3px);
+}
+
+/* ===========================================================
+   MENU SECTION
+   
+=========================================================== */
+.menu {
+    padding: 110px 60px 60px;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    color: #777;
+    margin-bottom: 50px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 30px;
+}
+
+
+.menu-card {
+    position: relative;
+
+    background-color: #fff;      
+    border: 1px solid #eee;      
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15)
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.menu-card h3 {
+    margin: 15px 0 5px;
+}
+
+.menu-card p {
+    color: #666;
+    font-size: 14px;
+    padding: 0 15px;
+}
+
+.price {
+    display: block;
+    margin: 12px 0 20px;
+    font-weight: bold;
+    color: #c08552;
+}
+
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    background-color: #c08552;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* ===========================================================
+   ABOUT SECTION
+   
+=========================================================== */
+.about {
+    padding: 80px 60px;
+    background-color: #faf6f1;
+}
+
+.about h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-img {
+    float: left;                 
+    width: 320px;
+    margin-right: 30px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    border: 4px solid #fff;
+}
+
+.about-text {
+    line-height: 1.8;
+    color: #555;
+}
+
+/* TOPIC (CSS): Clear */
+.clearfix {
+    clear: both;
+}
+
+/* ===========================================================
+   CONTACT SECTION
+=========================================================== */
+.contact {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.contact h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin: 6px 0;
+    color: #555;
+}
+
+/* ===========================================================
+   FOOTER
+   
+=========================================================== */
+.footer {
+    position: sticky;
+    bottom: 0;
+
+    text-align: center;
+    padding: 20px;
+    background-color: #2e2e2e;
+    color: white;
+    font-size: 14px;
+}
+
+/* ===========================================================
+   RESPONSIVE
+=========================================================== */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .about-img {
+        float: none;
+        width: 100%;
+        margin-right: 0;
+    }
+}
